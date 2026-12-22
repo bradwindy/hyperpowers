@@ -4,8 +4,7 @@ This is a plugin for claude code that provides a set of skills to execute a comp
 
 ## Structure
 
-- `skills/` - Core skills, each subdirectory has a `SKILL.md`
-- `commands/` - Slash commands (`/brainstorm`, `/write-plan`)
+- `skills/` - Core skills, each subdirectory has a `SKILL.md`. Slash commands are skills too
 - `agents/` - Subagent definitions
 - `hooks/` - Session hooks
 - `tests/claude-code/` - Skills tests using Claude CLI
@@ -45,13 +44,13 @@ When making significant improvements to Hyperpowers, update the documentation:
  
 ## Plugin Version Updates
 
-**ALWAYS** offer to update the plugin version number once work is deemed completed.
+Once work is complete, offer to update the plugin version number.
 Follow [SemVer](https://semver.org/) versioning:
 - **Patch** (0.0.X): Bug fixes and tiny tweaks, backwards compatible
 - **Minor** (0.X.0): New features and improvements, backwards compatible
 - **Major** (X.0.0): Breaking changes (removed/renamed skills, incompatible behavior changes)
 
-Always offer the user to provide their own version instead too alongside your suggested version. Use AskUserQuestion for this.
+Suggest a version and let the user give their own instead. Use AskUserQuestion for this.
 When committing the version bump, also create a git tag with the same version number (e.g., `v0.9.0`).
 
 ## Issue Tracking
